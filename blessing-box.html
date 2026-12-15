@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="月老事務所｜月老信仰靈感文創商品：緣籤筒、良緣簿、緣心擺飾、緣線柱、月老公仔與緣符瓶。提供正修科技大學面交與超商取貨付款。" name="description"/>
+<meta content="#33201D" name="theme-color"/><title>月老好運籤桶｜月老事務所</title>
+
+
+
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="apple-touch-icon" href="assets/logo.png" />
+<link href="assets/site.css" rel="stylesheet"/>
+<link href="assets/theme-blush.css" rel="stylesheet"/></head>
+<body class="page-box">
+<a class="skip-link" href="#main">跳至主要內容</a>
+<header class="site-header"><div class="nav-row wrap">
+<a aria-label="月老事務所首頁" class="brand" href="index.html"><img class="brand-logo" src="assets/logo.png" alt="月老事務所 Logo" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='logo.png';}" /><span><strong>月老事務所</strong><small>YUE LAO · OBJECTS OF AFFECTION</small></span></a>
+<nav aria-label="主要導覽" class="desktop-nav"><a href="shop.html">緣分選物</a><a href="daily.html">今日良緣</a><a aria-current="page" class="active" href="blessing-box.html">月老好運籤</a><a href="guide.html">參拜指南</a><a href="wishes.html">心願繪馬</a></nav>
+<div class="nav-actions"><a aria-label="搜尋商品" class="icon-btn nav-search" href="shop.html#search-products"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.7" viewbox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.2"></circle><path d="m16.5 16.5 5 5"></path></svg></a><a aria-label="購物及取貨說明" class="icon-btn nav-user" href="guide.html"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.7" viewbox="0 0 24 24"><circle cx="12" cy="7.5" r="4"></circle><path d="M3.8 21c0-5 3.2-8 8.2-8s8.2 3 8.2 8"></path></svg></a><button aria-label="打開購物袋" class="bag-button icon-btn" data-action="open-cart" type="button"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M4 7.5h16l-1 13H5z"></path><path d="M8.2 9V6a3.8 3.8 0 0 1 7.6 0v3"></path></svg><span id="cart-count-badge">0</span></button><button aria-controls="mobile-menu" aria-expanded="false" aria-label="開啟導覽選單" class="menu-button icon-btn" data-action="menu" id="menu-button" type="button"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"></path></svg></button></div>
+</div><nav aria-label="展開導覽" class="mobile-menu" hidden="" id="mobile-menu"><a href="shop.html">緣分選物</a><a href="daily.html">今日良緣</a><a aria-current="page" class="active" href="blessing-box.html">月老好運籤</a><a href="guide.html">參拜指南</a><a href="wishes.html">心願繪馬</a><a href="guide.html#faq">購買小問答</a></nav></header>
+<div class="receipt-banner" hidden="" id="receipt-banner"><div class="wrap"><p><strong>訂單請求已送出</strong>，等待店家確認。<br/>請保留明細，避免重複送出。</p><button class="text-button" data-action="receipt">查看明細 ↗</button></div></div>
+<main id="main">
+<section class="inner-banner"><div class="wrap inner-banner-body"><span class="kicker">MOON GODDESS FORTUNE</span><h1>月老好運籤桶</h1><p>誠心許願，搖一搖籤桶，抽出今天的好運。</p></div></section>
+<section class="fortune-experience" id="fortune-stage"><div class="wrap fortune-wrap">
+ <div class="fortune-intro"><span class="kicker">YOUR LITTLE LUCKY MOMENT</span><h2>今天，想抽哪一種好運？</h2><p>選擇籤桶種類，心裡默念願望，再按下抽籤。讓一張小籤，為今天帶來一點期待。</p></div>
+ <div class="fortune-modes" role="group" aria-label="選擇籤桶種類">
+  <button type="button" class="fortune-mode active" data-fortune-mode="love" aria-pressed="true"><span class="mode-icon">♡</span><strong>姻緣好運籤</strong><small>桃花・告白・脫單・相處</small></button>
+  <button type="button" class="fortune-mode" data-fortune-mode="concert" aria-pressed="false"><span class="mode-icon">♫</span><strong>演唱會好運籤</strong><small>搶票・座位・視野・追星</small></button>
+ </div>
+ <div class="fortune-machine">
+  <div class="machine-heading"><span class="kicker" id="fortune-type-label">LOVE FORTUNE</span><span class="machine-status" id="machine-status" role="status">籤桶已準備好</span></div>
+  <div class="stick-bucket" id="stick-bucket" aria-label="月老姻緣籤桶"><div class="bucket-sticks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="bucket-rim"></div><div class="bucket-body"><span class="bucket-seal">月老</span><strong id="bucket-title">姻緣籤</strong><small>GOOD FORTUNE</small></div><div class="bucket-foot"></div></div>
+  <p class="bucket-hint" id="bucket-hint">雙手合十，想著心中的那個願望。</p>
+  <button class="button draw-button" id="draw-fortune-button" data-action="draw-fortune" type="button">開始抽籤 <span aria-hidden="true">↗</span></button>
+  <p class="sound-note">♪ 搖籤與抽籤音效｜首次點擊後啟用，可調整裝置音量</p>
+ </div>
+ <section class="fortune-result" id="fortune-result" aria-live="polite" hidden><div class="result-paper"><span class="kicker">YOUR FORTUNE</span><div class="result-number" id="result-number">第〇籤</div><div class="result-grade" id="result-grade">上上籤</div><h3 id="result-title"></h3><p class="result-poem" id="result-poem"></p><div class="result-divider"></div><p class="result-message" id="result-message"></p><div class="result-advice"><strong>月老小提醒</strong><span id="result-advice"></span></div><button class="text-button" type="button" data-action="draw-again">再抽一次 ↗</button></div></section>
+ <p class="fortune-disclaimer">本頁為娛樂與祝福性質的線上互動，籤詩隨機產生，不代表實際感情結果或演唱會購票保證。</p>
+</div></section></main>
+<footer class="site-footer"><div class="wrap"><div class="footer-top"><div class="footer-brand">月老事務所<p style="margin-top:14px">把好緣分，帶回日常。</p></div><nav aria-label="頁尾導覽" class="footer-links"><a href="shop.html">結緣選品</a><a href="guide.html#faq">購買小問答</a><button data-action="divination">月老靈籤 ↗</button></nav><p>正修科技大學面交<br/>時間與校內地點另行約定</p></div><div class="footer-bottom"><span>© 2026 月老事務所 · ATELIER DU DESTIN</span><span>月老文創選物 / 圖片為風格化示意</span></div></div></footer>
+<dialog aria-labelledby="cart-title" class="dialog drawer" id="cart-dialog"><div class="dialog-shell"><div class="dialog-head"><h2 id="cart-title">你的結緣袋 <span id="cart-heading-count"></span></h2><button aria-label="關閉結緣袋" class="close-button" data-close="">×</button></div><div class="dialog-body" id="cart-items"></div><div class="dialog-footer"><div class="total-row"><span>商品小計</span><strong id="cart-total">NT$ 0</strong></div><p class="cart-note">超商運費 NT$ 60 · 正修科技大學面交免運</p><button class="button full" data-action="checkout" id="checkout-button">填寫結緣訂單 ↗</button><button class="secondary-action" data-action="copy-cart">複製商品明細</button></div><p class="dialog-toast" role="status"></p></div></dialog>
+<dialog aria-labelledby="checkout-title" class="dialog" id="checkout-modal"><form class="dialog-shell" id="checkout-form" novalidate=""><div class="dialog-head"><h2 id="checkout-title">確認你的結緣訂單</h2><button aria-label="關閉結帳" class="close-button" data-close="" type="button">×</button></div><div class="dialog-body"><fieldset class="payment-options"><legend>付款與取貨方式</legend><label class="payment-option"><input checked="" name="payment-method" type="radio" value="cvs"/><span><strong>超商取貨付款</strong><small>商品到店以現金付款 · 運費 NT$ 60</small></span></label><label class="payment-option"><input name="payment-method" type="radio" value="meetup"/><span><strong>正修科技大學面交</strong><small>面交時現金付款 · 免運費</small></span></label></fieldset><div class="meetup-info" hidden="" id="meetup-info">面交地點：正修科技大學。<br/>時間與校內確切地點另行聯繫確認，請留下可聯絡的手機。</div><div class="field"><label for="checkout-name">聯絡人姓名</label><input autocomplete="name" id="checkout-name" maxlength="50" placeholder="請輸入真實姓名" required=""/></div><div class="field"><label for="checkout-phone">聯絡手機</label><input aria-describedby="phone-hint" autocomplete="tel" id="checkout-phone" inputmode="tel" maxlength="20" placeholder="0912-345-678" required="" type="tel"/><small id="phone-hint">09 開頭、共 10 碼，用於取件或面交聯繫。</small></div><fieldset class="field-pair" id="checkout-store-fields"><div class="field"><label for="checkout-store-brand">超商體系</label><select id="checkout-store-brand"><option>7-11</option><option>全家</option><option>萊爾富</option><option>OK</option></select></div><div class="field"><label for="checkout-store-name">門市名稱／店號</label><input id="checkout-store-name" maxlength="100" placeholder="例：鳳揚門市或店號" required=""/></div></fieldset><div class="summary"><div class="summary-items" id="checkout-items"></div><div class="total-row"><span>商品小計</span><span id="checkout-subtotal-display"></span></div><div class="total-row"><span>運費</span><span id="checkout-shipping-display"></span></div><div class="total-row"><b>應付總金額</b><strong id="checkout-total-display"></strong></div></div><p class="checkout-info" id="checkout-payment-note"></p></div><div class="dialog-footer"><p aria-live="polite" class="status" id="order-status" role="status"></p><button class="button full" id="submit-order-button" type="submit">確認送出訂單 ↗</button><button class="secondary-action" data-action="copy-checkout" type="button">複製本次訂單明細</button></div><p class="dialog-toast" role="status"></p></form></dialog>
+<dialog aria-labelledby="detail-title" class="dialog" id="detail-dialog"><div class="dialog-shell"><div class="dialog-head"><h2 id="detail-title"></h2><button aria-label="關閉商品介紹" class="close-button" data-close="">×</button></div><div class="dialog-body"><div aria-hidden="true" class="detail-image" id="detail-image"></div><div class="detail-copy" id="detail-copy"></div></div><div class="dialog-footer"><button class="button full" id="detail-add">放入結緣袋 ↗</button></div><p class="dialog-toast" role="status"></p></div></dialog>
+<dialog aria-labelledby="receipt-title" class="dialog" id="receipt-dialog"><div class="dialog-shell"><div class="dialog-head"><h2 id="receipt-title">本次送出明細</h2><button aria-label="關閉訂單明細" class="close-button" data-close="">×</button></div><div class="dialog-body"><pre class="receipt-text" id="receipt-text"></pre><p class="checkout-info">這是送出紀錄，並非店家收單或付款證明。請保留明細，等候店家確認。</p></div><div class="dialog-footer"><button class="button full" data-action="copy-receipt">複製明細</button></div><p class="dialog-toast" role="status"></p></div></dialog>
+<dialog aria-labelledby="divination-title" class="dialog divination-dialog" id="divination-modal"><div class="dialog-shell"><div class="dialog-head"><h2 id="divination-title">月老靈籤</h2><button aria-label="關閉月老靈籤" class="close-button" data-close="">×</button></div><p class="iframe-note">若內容無法載入，可<a class="text-button" href="https://yuelaoqiuqian.vercel.app" rel="noopener noreferrer" target="_blank">另開分頁 ↗</a></p><iframe id="divination-iframe" referrerpolicy="no-referrer" title="月老靈籤互動網站"></iframe></div></dialog>
+<dialog aria-labelledby="copy-title" class="dialog" id="copy-dialog"><div class="dialog-shell"><div class="dialog-head"><h2 id="copy-title">選取並複製明細</h2><button aria-label="關閉複製視窗" class="close-button" data-close="">×</button></div><div class="dialog-body"><p class="checkout-info">瀏覽器未開放自動複製，請長按文字或使用 Ctrl／⌘ + C。</p><textarea aria-label="待複製內容" class="copy-textarea" id="copy-text" readonly=""></textarea></div></div></dialog>
+<div aria-live="polite" class="toast-region" id="toast-region" role="status"></div>
+<script defer="" src="assets/site.js"></script>
+<script id="font-license" type="text/plain">
+Google Inc.
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+</script>
+</body></html>

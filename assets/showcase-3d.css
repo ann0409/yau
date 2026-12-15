@@ -1,0 +1,451 @@
+/* 月老事務所｜無框滿版 360° 3D 輪播（#CEB5AD 柔霧玫瑰奶茶實色版，一屏完整比例） */
+#shop.shop-section.section {
+  background: #CEB5AD;
+  border-top: 1px solid #C0A59C;
+  border-bottom: 1px solid #C0A59C;
+  color: #392421;
+  padding: 36px 0 32px;
+  scroll-margin-top: 84px;
+  overflow: hidden;
+  position: relative;
+}
+
+.yl-3d-showcase {
+  width: 100%;
+  margin: 0 auto;
+  text-align: center;
+  position: relative;
+  outline: none;
+}
+
+/* 頂部置中標題 */
+.yl-3d-header {
+  padding: 0 24px;
+  margin-bottom: 0;
+}
+
+.yl-3d-eyebrow {
+  display: inline-block;
+  font-family: var(--sans);
+  font-size: 10px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: #543833;
+}
+
+.yl-3d-heading {
+  font-family: var(--serif);
+  font-size: clamp(26px, 3.1vw, 38px);
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  line-height: 1.28;
+  color: #392421;
+  margin: 6px 0 0;
+}
+
+.yl-3d-heading em {
+  font-style: italic;
+  font-weight: 400;
+  color: #633D36;
+  letter-spacing: 0.1em;
+}
+
+/* 全寬無框 3D 浮空舞台（壓縮多餘上下空白，桌機可一屏完整顯示） */
+.yl-3d-stage {
+  position: relative;
+  width: 100%;
+  height: clamp(275px, 39vh, 370px);
+  margin: 0 auto;
+  border: 0;
+  background: transparent;
+  overflow: visible;
+  user-select: none;
+  touch-action: pan-y;
+}
+
+.yl-3d-stage.is-empty { height: 110px; }
+
+.yl-3d-stage.is-dragover::after {
+  content: "放開以預覽 .glb 實物模型";
+  position: absolute;
+  inset: 14px 24px;
+  border: 1px dashed #462D29;
+  background-color: #E4D1CA;
+  color: #392421;
+  font-family: var(--serif);
+  font-size: 14px;
+  letter-spacing: 0.14em;
+  display: grid;
+  place-items: center;
+  z-index: 6;
+  pointer-events: none;
+}
+
+.yl-3d-stage canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+  border: 0;
+  background: transparent;
+  cursor: grab;
+}
+
+.yl-3d-stage canvas.is-side-hover { cursor: pointer; }
+.yl-3d-stage canvas:active { cursor: grabbing; }
+
+.yl-3d-loading {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  font-family: var(--serif);
+  font-size: 12px;
+  letter-spacing: 0.24em;
+  color: #4E3430;
+  pointer-events: none;
+}
+
+.yl-3d-loading[hidden] { display: none; }
+
+/* 零邊框左右箭頭 */
+.yl-3d-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  border: 0;
+  background: transparent;
+  color: #6E514B;
+  font-size: 36px;
+  font-weight: 200;
+  line-height: 1;
+  padding: 16px 20px;
+  cursor: pointer;
+  z-index: 3;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.yl-3d-nav:hover { color: #392421; }
+.yl-3d-nav[hidden] { display: none; }
+.yl-3d-prev { left: clamp(8px, 3vw, 44px); }
+.yl-3d-prev:hover { transform: translate(-3px, -50%); }
+.yl-3d-next { right: clamp(8px, 3vw, 44px); }
+.yl-3d-next:hover { transform: translate(3px, -50%); }
+
+.yl-3d-fallback {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: min(420px, calc(100% - 40px));
+  text-align: center;
+  z-index: 5;
+  color: #392421;
+}
+
+.yl-3d-fallback[hidden] { display: none; }
+.yl-3d-fallback p { font-size: 13px; line-height: 1.8; margin-bottom: 14px; }
+.yl-3d-fallback code { color: #5E3A33; font-size: 12px; }
+
+/* 細線互動提示 */
+.yl-3d-guide {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  max-width: 480px;
+  margin: -10px auto 14px;
+  padding: 0 24px;
+  position: relative;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.yl-3d-guide::before,
+.yl-3d-guide::after {
+  content: "";
+  flex: 1;
+  max-width: 64px;
+  height: 1px;
+  background-color: #9C7E76;
+}
+
+.yl-3d-guide span {
+  font-family: var(--sans);
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  color: #48302C;
+  white-space: nowrap;
+}
+
+/* 置中商品資訊 */
+.yl-3d-meta {
+  padding: 0 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.yl-3d-meta[hidden] { display: none; }
+
+.yl-3d-counter {
+  font-family: var(--sans);
+  font-size: 10px;
+  letter-spacing: 0.26em;
+  color: #543833;
+  margin-bottom: 6px;
+}
+
+.yl-3d-title {
+  font-family: var(--serif);
+  font-size: clamp(24px, 2.5vw, 32px);
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  color: #392421;
+  line-height: 1.25;
+  margin: 0;
+  display: inline-flex;
+  align-items: baseline;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+}
+
+.yl-3d-dash { color: #8B6D66; font-weight: 300; }
+
+.yl-3d-price {
+  font-family: var(--serif);
+  font-size: clamp(18px, 1.9vw, 22px);
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  color: #54342F;
+}
+
+.yl-3d-subtitle {
+  font-family: var(--serif);
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  color: #48302C;
+  margin: 7px 0 13px;
+  line-height: 1.6;
+}
+
+/* 材質色票圓點 */
+.yl-3d-swatches {
+  display: inline-flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 16px;
+}
+
+.yl-swatch {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 1px solid #8F726A;
+  padding: 0;
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+  opacity: 0.86;
+}
+
+.yl-swatch:hover { opacity: 1; transform: scale(1.14); }
+
+.yl-swatch.active {
+  opacity: 1;
+  transform: scale(1.1);
+  border-color: #392421;
+  box-shadow: 0 0 0 2.5px #CEB5AD, 0 0 0 4px #392421;
+}
+
+.yl-swatch[data-finish="original"] {
+  background: linear-gradient(135deg, #FAF7F2 50%, #AE774D 50%);
+}
+.yl-swatch[data-finish="ivory"] { background-color: #FAF7F2; }
+.yl-swatch[data-finish="pink"]  { background-color: #CE8E8B; }
+.yl-swatch[data-finish="wood"]  { background-color: #AE774D; }
+.yl-swatch[data-finish="gold"]  { background-color: #CCA56B; }
+
+/* 輕盈俐落的實色按鈕與文字連結 */
+.yl-3d-cta-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.yl-3d-cta-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  min-width: 176px;
+  padding: 11px 30px;
+  background-color: #462D29;
+  color: #FAF6F1;
+  border: 0;
+  border-radius: 2px;
+  font-family: var(--serif);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.yl-3d-cta-primary:hover {
+  background-color: #63413B;
+  color: #FFFFFF;
+  transform: translateY(-1px);
+}
+
+.yl-3d-cta-primary .yl-arrow-glyph {
+  font-size: 15px;
+  line-height: 1;
+  transition: transform 0.2s ease;
+}
+
+.yl-3d-cta-primary:hover .yl-arrow-glyph { transform: translateX(4px); }
+
+.yl-3d-cta-link {
+  border: 0;
+  border-bottom: 1px solid #7E6059;
+  background: transparent;
+  color: #392421;
+  font-family: var(--serif);
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  padding: 3px 2px;
+  cursor: pointer;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.yl-3d-cta-link:hover {
+  color: #633D36;
+  border-bottom-color: #392421;
+}
+
+/* 底部無框細線切換列 */
+.yl-3d-tabs-shell {
+  margin: 22px auto 0;
+  max-width: 780px;
+  padding: 0 24px;
+}
+
+.yl-3d-tabs {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(18px, 3.4vw, 42px);
+  border-bottom: 1px solid #B0948B;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.yl-3d-tabs::-webkit-scrollbar { display: none; }
+
+.yl-3d-tab {
+  position: relative;
+  flex: 0 0 auto;
+  border: 0;
+  background: transparent;
+  color: #563C37;
+  font-family: var(--serif);
+  font-size: 13px;
+  letter-spacing: 0.15em;
+  padding: 10px 4px 12px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+.yl-3d-tab:hover,
+.yl-3d-tab.active { color: #392421; }
+
+.yl-3d-tab.active { font-weight: 600; }
+
+.yl-3d-tab.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 2px;
+  background-color: #392421;
+}
+
+/* shop.html 分類／搜尋列同步配色 */
+#shop .shop-filter {
+  max-width: 780px;
+  margin: 30px auto 0;
+  padding: 20px 24px 0;
+  border-top: 0;
+}
+
+#shop .shop-filter-title { display: none; }
+
+#shop .shop-tools {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 24px;
+  flex-wrap: wrap;
+}
+
+#shop .tabs { gap: 18px; }
+
+#shop .tab {
+  color: #563C37;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  padding: 6px 0;
+  border-bottom: 1px solid transparent;
+}
+
+#shop .tab[aria-pressed="true"] {
+  color: #392421;
+  border-bottom-color: #392421;
+}
+
+#shop .search-sort { gap: 16px; }
+
+#shop .search-sort input,
+#shop .search-sort select {
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid #967870;
+  border-radius: 0;
+  color: #392421;
+  padding: 5px 2px;
+  font-size: 12px;
+}
+
+#shop .search-sort input { width: 144px; }
+#shop .search-sort input::placeholder { color: #6B4F49; }
+#shop .search-sort select { cursor: pointer; }
+#shop .search-sort select option { background-color: #F3E5E0; color: #392421; }
+
+#shop .empty-state {
+  text-align: center;
+  color: #48302C;
+  letter-spacing: 0.08em;
+  padding: 22px 0 4px;
+}
+
+.yl-3d-error-box {
+  padding: 44px 24px;
+  text-align: center;
+  color: #392421;
+  font-size: 14px;
+}
+
+@media (max-width: 760px) {
+  #shop.shop-section.section { padding: 34px 0 30px; scroll-margin-top: 72px; }
+  .yl-3d-stage { height: 300px; }
+  .yl-3d-nav { display: none; }
+  .yl-3d-guide span { font-size: 9px; letter-spacing: 0.14em; }
+  .yl-3d-tabs { justify-content: flex-start; padding: 0 8px; gap: 22px; }
+  #shop .tabs { justify-content: center; width: 100%; }
+  #shop .search-sort { width: 100%; margin-top: 10px; }
+  #shop .search-sort input { flex: 1; width: auto; }
+}
