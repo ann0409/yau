@@ -46,7 +46,7 @@
       desc: '以微笑月老形象設計的收藏公仔，傳遞溫潤喜氣的祝福心意。'
     },
     {
-      id: 6, category: 'carry', art: 'white_charm', name: '緣符瓶',
+      id: 6, category: 'carry', art: 'white_charm', name: '符緣令',
       shortDesc: '納緣祈福・隨身守護', price: 180, badge: '新品', scaleBoost: 0.96,
       defaultFinish: { color: 0xfaf7f2, roughness: 0.60, metalness: 0.01 },
       desc: '小巧的緣字護符造型文創飾物，將日常祝福收藏在身邊。'
